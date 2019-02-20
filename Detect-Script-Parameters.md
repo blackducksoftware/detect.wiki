@@ -21,4 +21,4 @@ Additional options can be specified to the curl command used to download detect 
 ### DETECT_JAVA_OPTS (Bash Only)
 Additional options can be specified to the java command used to execute detect. The powershell script does not currently support this setting.
 
-_**Updated for version 1.0.4 of the powershell and bash scripts. **_
+_Updated for version 1.0.4 of the powershell and bash scripts._
