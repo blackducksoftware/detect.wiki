@@ -1,6 +1,4 @@
-The detect bash and powershell script uses the following environment variables.
-
-As of version 1.0.4 of the powershell and bash scripts. 
+The detect bash and powershell scripts use the following environment variables.
 
 ### DETECT_SOURCE
 If the detect source is specified, the script will use this url to download the detect jar.
@@ -22,3 +20,5 @@ Setting this variable to '1' causes the script not to ensure that java is on the
 Additional options can be specified to the curl command used to download detect such as proxy settings. The powershell does not support this as it does not use curl. To supply proxy information to the powershell you can simply set the detect proxy settings as environment variables.
 ### DETECT_JAVA_OPTS (Bash Only)
 Additional options can be specified to the java command used to execute detect. The powershell script does not currently support this setting.
+
+Updated for version 1.0.4 of the powershell and bash scripts. 
