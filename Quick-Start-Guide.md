@@ -1,8 +1,8 @@
-# BDS Hub Detect Instructions
+# Synopsys Detect Instructions
 
 ## Table of Contents
 
-1. [What is Hub Detect?](#whatisdetect)
+1. [What is Detect?](#whatisdetect)
 1. [Running your first scan](#firstscan)
 	* [Windows](#windows)
 	* [Linux/Unix](#linux)
@@ -10,14 +10,14 @@
 1. [Package Manager Examples](#examples)
 
 
-## What is Hub Detect? 
+## What is Detect? 
 <a name="whatisdetect"></a>
 
-Hub Detect is a utility (developed by Black Duck Software) to identify all open source contained within an application. It utilizes two primary methods of detection:
+Detect is a utility (developed by Black Duck Software) to identify all open source contained within an application. It utilizes two primary methods of detection:
 
 * **Package Manager Identification**
 
-	If the project Hub Detect is inspecting uses a package manager, it will be invoked to reconcile all the parent and transitive dependences. 
+	If the project Detect is inspecting uses a package manager, it will be invoked to reconcile all the parent and transitive dependencies. 
 
 * **Signature Scanning**
 
@@ -53,14 +53,14 @@ This is meant to be run from inside a command window. See the detect.ps1 file fo
 Send results to Black Duck:
 
 ```
-powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect" --blackduck.hub.url=http://myhub.url --blackduck.hub.username=myusername --blackduck.hub.password=mypassword
+powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect" --blackduck.url=http://my.url --blackduck.username=myusername --blackduck.password=mypassword
 ```
 
 
 Offline scan to create JSON:
 
 ```
-powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect" --detect.hub.signature.scanner.host.url=https://saleshub.blackducksoftware.com --detect.hub.signature.scanner.dry.run=true --blackduck.hub.offline.mode=true
+powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect" --detect.signature.scanner.host.url=https://sales.blackducksoftware.com --detect.signature.scanner.dry.run=true --blackduck.offline.mode=true
 ```
 
 ## Linux/Unix
@@ -73,17 +73,17 @@ Send results to the Hub:
 
 ```
 #!/bin/bash
-bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --blackduck.hub.url=http://myhub.url --blackduck.hub.username=myusername --blackduck.hub.password=mypassword
+bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --blackduck.url=http://my.url --blackduck.username=myusername --blackduck.password=mypassword
 ```
 
 Offline scan to create JSON:
 
 ```
 #!/bin/bash
-bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.hub.signature.scanner.host.url=https://saleshub.blackducksoftware.com --detect.hub.signature.scanner.dry.run=true --blackduck.hub.offline.mode=true
+bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --detect.signature.scanner.host.url=https://sales.blackducksoftware.com --detect.signature.scanner.dry.run=true --blackduck.offline.mode=true
 ```
 
-## Common Hub Detect properties
+## Common Detect properties
 
 <a name="common"></a>
 
@@ -96,29 +96,29 @@ bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) -hv
 
 **Automatically import certificates**
 
-You can automatically import certificates from your instance of the Hub. This is a convenience feature, and your certificates should be imported by your administrator. However, if the certificate is not imported, Hub Detect imports the certificate for you using the following property set to true.
+You can automatically import certificates from your instance of the Black Duck. This is a convenience feature, and your certificates should be imported by your administrator. However, if the certificate is not imported, Detect imports the certificate for you using the following property set to true.
 
 
 Property: 
 
 ```
---blackduck.hub.trust.cert=true
+--blackduck.trust.cert=true
 ```
 
 Example:
 
 ```
 #!/bin/bash
-bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --blackduck.hub.url=http://myhub.url --blackduck.hub.username=myusername --blackduck.hub.password=mypassword --blackduck.hub.trust.cert=true
+bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --blackduck.url=http://my.url --blackduck.username=myusername --blackduck.password=mypassword --blackduck.trust.cert=true
 ```
 
-## Hub Detect Examples
+## Detect Examples
 
 <a name="examples"></a>
 
-**Running Hub Detect with Maven**
+**Running Detect with Maven**
 
-When running Hub Detect with Maven, make sure to run the appropriate maven command prior to executing Hub Detect command.
+When running Detect with Maven, make sure to run the appropriate maven command prior to executing Detect command.
 
 Maven build command:
 
@@ -126,7 +126,7 @@ Maven build command:
 mvn clean package
 ```
 
-If you need to specify of the Maven executable add the following property to your Hub Detect command:
+If you need to specify of the Maven executable add the following property to your Detect command:
 
 ```
 --detect.maven.path=/path/to/maven
@@ -136,7 +136,7 @@ Example:
 
 ```
 #!/bin/bash
-bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --blackduck.hub.url=http://myhub.url --blackduck.hub.username=myusername --blackduck.hub.trust.cert=true --detect.maven.path/path/to/maven
+bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh) --blackduck.url=http://my.url --blackduck.username=myusername --blackduck.trust.cert=true --detect.maven.path=/path/to/maven
 ```
 
 
