@@ -63,6 +63,8 @@ Offline scan to create JSON:
 powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm https://blackducksoftware.github.io/hub-detect/hub-detect.ps1?$(Get-Random) | iex; detect" --detect.signature.scanner.host.url=https://sales.blackducksoftware.com --detect.signature.scanner.dry.run=true --blackduck.offline.mode=true
 ```
 
+Note that if you run the powershell script from within a powershell window itself, by default it will exit the window. To disable that behavior see Detect Script Parameters wiki page.
+
 ## Linux/Unix
 
 <a name="linux"></a>
