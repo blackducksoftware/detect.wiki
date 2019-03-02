@@ -1,5 +1,7 @@
 # Synopsys Detect Instructions
 
+This document is now obsolete. Please refer to [Synopsys Confluence] for the most up to date documentation.(https://synopsys.atlassian.net/wiki/spaces/INTDOCS/pages/62423113/Synopsys+Detect)
+
 ## Table of Contents
 
 1. [What is Detect?](#whatisdetect)
