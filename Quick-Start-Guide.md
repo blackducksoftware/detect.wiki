@@ -1,6 +1,6 @@
 # Synopsys Detect Instructions
 
-This document is now obsolete. Please refer to https://synopsys.atlassian.net/wiki/spaces/INTDOCS/pages/62423113/Synopsys+Detect for the most up to date documentation.
+**This document is now obsolete.** Please refer to https://synopsys.atlassian.net/wiki/spaces/INTDOCS/pages/62423113/Synopsys+Detect for the most up to date documentation.
 
 ## Table of Contents
 
