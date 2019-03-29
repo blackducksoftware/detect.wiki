@@ -28,15 +28,15 @@ Optional: The area in detect that this change affected. Try to keep short and om
 * The package: property, help, options, diagnostics ...
 
 ## Subject
-Required: A brief description of the commit, the shorter the better. Full sentences with capitalization and dots.
+Required: A brief description of the commit, the shorter the better. Full sentences with capitalization and periods.
 
 ## Body 
-Optional: A place to discuss the reason for this commit and the changes included in it. Full sentences with capitalization and dots.
+Optional: A place to discuss the reason for this commit and the changes included in it. Full sentences with capitalization and periods.
 
 ## Footer
-Optional: Use the footer to reference issues, whether from github or jira. Capitalized but with no dot. In general, the following formats are recommended.
+Optional: Use the footer to reference issues, whether from github or jira. Capitalized but with no period. In general, the following formats are recommended.
 * `Fixes <issue>`
-* `Relates to <issue>`
+* `Related to <issue>`
 
 # Examples
 
