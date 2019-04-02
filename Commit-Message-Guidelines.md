@@ -4,7 +4,7 @@ In a (new) effort to make commits easier to review and to follow a consistent fo
 The structure of a commit message should be as follows.
 
 ```
-<type>(<scope>): <subject> (footer)
+<type>(<scope>): <subject> (<footer>)
 
 <body>
 ```
@@ -32,10 +32,10 @@ Required: A brief description of the commit, the shorter the better. Full senten
 Optional: A place to discuss the reason for this commit and the changes included in it. Full sentences with capitalization and periods.
 
 ## Footer
-Optional: Use the footer to reference issues, whether from github or jira. Capitalized but with no period. In general, the following formats are recommended. 'Fixes' and no description along with an <issue> mean the same thing. 
-* `(<issue>)`
-* `(Fixes <issue>)`
-* `(Related to <issue>)`
+Optional: Use the footer to reference issues, whether from github or jira. Capitalized but with no period. In general, the following formats are recommended. Try to reference only a single issue and match one of the following formats.
+* `(<issue>)`: Shorthand for Fixes.
+* `(Fixes <issue>)`: Use when this commit fixes the given issue.
+* `(Related to <issue>)`: Use when this commit is a consequence of or related to the given issue.
 
 # Examples
 
@@ -43,7 +43,10 @@ Optional: Use the footer to reference issues, whether from github or jira. Capit
 fix(filefinder): Won't follow symlinks during traversal. (Fixes IDETECT-1166)
 ```
 ```
-fix(bazel): Properly handling an NPE. (IDETECT-1199)
+fix(bazel): Properly handling an NPE. (IDETECT-2122)
+```
+```
+style(bazel): Removing extra new lines. (Related to IDETECT-2122)
 ```
 
 ```
