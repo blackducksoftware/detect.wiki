@@ -4,11 +4,9 @@ In a (new) effort to make commits easier to review and to follow a consistent fo
 The structure of a commit message should be as follows.
 
 ```
-<type>(<scope>): <subject>
+<type>(<scope>): <subject> (footer)
 
 <body>
-
-<footer>
 ```
 
 ## Type
@@ -34,16 +32,18 @@ Required: A brief description of the commit, the shorter the better. Full senten
 Optional: A place to discuss the reason for this commit and the changes included in it. Full sentences with capitalization and periods.
 
 ## Footer
-Optional: Use the footer to reference issues, whether from github or jira. Capitalized but with no period. In general, the following formats are recommended.
-* `Fixes <issue>`
-* `Related to <issue>`
+Optional: Use the footer to reference issues, whether from github or jira. Capitalized but with no period. In general, the following formats are recommended. 'Fixes' and no description along with an <issue> mean the same thing. 
+* `(<issue>)`
+* `(Fixes <issue>)`
+* `(Related to <issue>)`
 
 # Examples
 
 ```
-fix(file): Won't follow symlinks during traversal.
-
-Fixes IDETECT-1166
+fix(filefinder): Won't follow symlinks during traversal. (Fixes IDETECT-1166)
+```
+```
+fix(bazel): Properly handling an NPE. (IDETECT-1199)
 ```
 
 ```
@@ -61,13 +61,9 @@ build: Using new libraries.
 ```
 
 ```
-refactor(polaris): Polaris uses getters for connection status.
-
-Related to IDETECT-1238
+refactor(polaris): Polaris uses getters for connection status. (Related to IDETECT-1238)
 ```
 
 ```
-refactor(npm): Renamed npm project dependencies to declared dependencies to better indicate intent.
-
-Related to IDETECT-1209
+refactor(npm): Renamed npm project dependencies to declared dependencies to better indicate intent. (Related to IDETECT-1209)
 ```
