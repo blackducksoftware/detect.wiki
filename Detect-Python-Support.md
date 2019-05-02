@@ -1,6 +1,6 @@
 Detect has two detectors for Python:
-* [Pip](#pipdetector)
-* [Pipenv](#pipenvdetector)
+* [Pip Detector](#pipdetector)
+* [Pipenv Detector](#pipenvdetector)
 
 <a name="pipdetector"></a>
 # The Pip Detector 
