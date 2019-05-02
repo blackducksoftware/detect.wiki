@@ -1,0 +1,33 @@
+Detect has two detectors for Python:
+* Pip
+* Pipenv
+
+The Pip Detector can discover dependencies of Python projects.
+
+The Pip Detector will attempt to run on your project if either a setup.py file is found, or a requirements.txt file is provided via the --detect.pip.requirements.path property.
+
+The Pip Detector also requires python and pip executables.
+
+The Pip Detector runs the pip-inspector.py script, which uses python/pip libararies to query the pip cache for the project (which may or may not be a virtual environment) for dependency information:
+1. pip-inspector.py queries for the project dependencies by project name (which can be discovered using setup.py, or provided via the detect.pip.project.name property) using the pkg_resources library. If your project has been installed into the pip cache, this will discover dependencies specified in setup.py.
+1. If a requirements.txt file was provided, pip-inspector.py uses a python API, parse_requirements, to query the requirements.txt file for possible additional dependencies, and uses the pkg_resources library to query for the details of each one. (The parse_requirements API is unstable, leading to the decision to deprecate this detector.)
+
+Ramifications of this approach:
+* Because pip-inspector.py uses the pkg_resources library to discover dependencies, only those packages which have been installed into the pip cache will be included in the output. Additional details are available in the setuptools doc.
+Recommendations:
+* Plan to migrate to Pipenv, since this detector is deprecated
+* Create a setup.py file
+* Install your project into the pip cache
+* If there are any dependencies specified in requirements.txt that are not specified in setup.py, provide the requirements.txt file
+
+Pipenv Detector
+
+The Pipenv Detector can discover dependencies of Python projects.
+
+The Pipenv Detector will attempt to run on your project if either of the following is true:
+1. A Pipfile is found
+1. A Pipfile.lock file is found 
+
+The Pipenv Detector also requires: python and pipenv executables.
+
+The Pip Detector runs “pipenv run pip freeze” and “pipenv graph –bare” and derives dependency info from the output.
