@@ -2,8 +2,8 @@ Detect has two detectors for Python:
 * [Pip](#pipdetector)
 * [Pipenv](#pipenvdetector)
 
-# The Pip Detector 
 <a name="pipdetector"></a>
+# The Pip Detector 
 
 The Pip Detector can discover dependencies of Python projects.
 
@@ -24,8 +24,8 @@ Recommendations:
 * Install your project into the pip cache
 * If there are any dependencies specified in requirements.txt that are not specified in setup.py, provide the requirements.txt file
 
-# Pipenv Detector
 <a name="pipenvdetector"></a>
+# Pipenv Detector
 
 The Pipenv Detector can discover dependencies of Python projects.
 
