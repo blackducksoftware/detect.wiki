@@ -16,8 +16,9 @@ The Pip Detector runs the pip-inspector.py script, which uses python/pip libarar
 
 Ramifications of this approach:
 * Because pip-inspector.py uses the pkg_resources library to discover dependencies, only those packages which have been installed into the pip cache will be included in the output. Additional details are available in the setuptools doc.
+
 Recommendations:
-* Plan to migrate to Pipenv, since this detector is deprecated
+* Plan to migrate to Pipenv, since the Pip Detector is deprecated. While using the Pip Detector:
 * Create a setup.py file
 * Install your project into the pip cache
 * If there are any dependencies specified in requirements.txt that are not specified in setup.py, provide the requirements.txt file
