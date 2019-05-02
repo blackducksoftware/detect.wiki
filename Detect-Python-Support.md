@@ -2,7 +2,9 @@ Detect has two detectors for Python:
 * Pip
 * Pipenv
 
-# The Pip Detector can discover dependencies of Python projects.
+# The Pip Detector 
+
+The Pip Detector can discover dependencies of Python projects.
 
 The Pip Detector will attempt to run on your project if either a setup.py file is found, or a requirements.txt file is provided via the --detect.pip.requirements.path property.
 
