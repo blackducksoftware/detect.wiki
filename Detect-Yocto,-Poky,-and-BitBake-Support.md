@@ -2,7 +2,7 @@
 
 ## Unsupported Yocto version
 
-Symptom: Error in log like: `ERROR: Nothing PROVIDES '…'`
+Symptom: Error in log like: `ERROR: Nothing PROVIDES '<package>'`
 
 Suggested troubleshooting steps:
 1. Find the corresponding `“bitbake -g”` command in the log.
