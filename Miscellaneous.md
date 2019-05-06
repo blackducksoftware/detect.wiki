@@ -1,3 +1,7 @@
+### Warning
+
+Some of the details on this page are out of date.
+
 ### Run: 
 
     bash <(curl -s https://blackducksoftware.github.io/hub-detect/hub-detect.sh)
