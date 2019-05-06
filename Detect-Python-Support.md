@@ -17,6 +17,7 @@ The Pip Detector runs the pip-inspector.py script, which uses python/pip libarar
 
 Ramifications of this approach:
 * Because pip-inspector.py uses the pkg_resources library to discover dependencies, only those packages which have been installed into the pip cache (that is, appear in the output of pip list) will be included in the output. Additional details are available in the setuptools doc.
+* If the packages have been installed into a virtual environment for your project, you will need to run Detect from within that virtual environment.
 * If you are using a tool (such as poetry) that sets up a python virtual environment, you will need to run Detect from within that virtual environment.
 
 Recommendations:
