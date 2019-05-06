@@ -2,11 +2,14 @@
 
 The BitBake Detector can discover dependencies of custom Linux distribution projects built using Yocto version 2.3 and higher.
 
-The BitBake Detector will attempt to run on your project if you provide a BitBake build environment name (via the property), a build environment setup script of that name is found in the source directory, and you provide at least one recipe name via the BitBake package names property.
+The BitBake Detector will attempt to run on your project if all of the following are true:
+1. You provide a BitBake build environment name (via the property)
+1. A build environment setup script of that name is found in the source directory
+1. You provide at least one recipe name via the BitBake package names property.
 
 The BitBake Detector also requires a bash executable.
 
-The BitBake Detector does the following: For each provided recipe name: The detector sources the build environment setup script and executes bitbake -g <recipe name> to generate a dependency file ‘recipe-depends.dot’ that it parses for dependency information. 
+The BitBake Detector does the following for each provided recipe name: The detector sources the build environment setup script and executes `bitbake -g <recipe name>` to generate a dependency file _recipe-depends.dot_ that it parses for dependency information. 
 
 # Troubleshooting Tips
 
