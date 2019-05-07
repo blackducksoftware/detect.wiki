@@ -1,3 +1,5 @@
+Note: The most up-to-date sources of this information are the scripts themselves.
+
 The detect bash and powershell scripts use the following environment variables.
 
 ### DETECT_SOURCE
