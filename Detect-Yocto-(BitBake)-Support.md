@@ -7,7 +7,9 @@ The BitBake Detector will attempt to run on your project if all of the following
 1. A build environment setup script of that name is found in the source directory
 1. You provide at least one recipe name via the BitBake package names property.
 
-The BitBake Detector also requires a bash executable.
+The BitBake Detector requires the bitbake command to be on the $PATH.
+
+The BitBake Detector also requires a bash executable, which it looks for on $PATH. You can override this by setting the bash path property.
 
 The BitBake Detector does the following for each provided recipe name: The detector sources the build environment setup script and executes `bitbake -g <recipe name>` to generate a dependency file _recipe-depends.dot_ that it parses for dependency information. 
 
