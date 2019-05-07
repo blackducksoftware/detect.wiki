@@ -1,5 +1,6 @@
 * [Configuring the Detect Script via Environment Variables](https://github.com/blackducksoftware/synopsys-detect/wiki/Configuring-the-Detect-Script-via-Environment-Variables)
 * [Maven Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Detect-Maven-Support)
+* [Gradle Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Gradle-Support)
 * [Python Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Detect-Python-Support)
 * [Yocto / BitBake Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Detect-Yocto-(BitBake)-Support)
 * [Miscellaneous](https://github.com/blackducksoftware/synopsys-detect/wiki/Miscellaneous)
