@@ -9,7 +9,9 @@ The Pip Detector can discover dependencies of Python projects.
 
 The Pip Detector will attempt to run on your project if either a setup.py file is found, or a requirements.txt file is provided via the --detect.pip.requirements.path property.
 
-The Pip Detector also requires python and pip executables.
+The Pip Detector also requires python and pip executables:
+* Detect looks for python (or python3 if the Detect python3 property is set to true) on $PATH.
+* Detect looks for pip (or pip3 if the Detect python3 property is set to true) on $PATH.
 
 The Pip Detector runs the [pip-inspector.py script](https://github.com/blackducksoftware/synopsys-detect/blob/master/src/main/resources/pip-inspector.py), which uses python/pip libararies to query the pip cache for the project (which may or may not be a virtual environment) for dependency information:
 1. pip-inspector.py queries for the project dependencies by project name (which can be discovered using setup.py, or provided via the detect.pip.project.name property) using the [pkg_resources library](https://setuptools.readthedocs.io/en/latest/pkg_resources.html). If your project has been installed into the pip cache, this will discover dependencies specified in setup.py.
