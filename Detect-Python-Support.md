@@ -24,6 +24,7 @@ Ramifications of this approach:
 
 Recommendations:
 * Plan to migrate to Pipenv, since the Pip Detector is deprecated. While using the Pip Detector:
+* Be sure that Detect is finding the correct python. This is a particular concern if your system has multiple versions of python installed; you want to be sure Detect is using the right python version.
 * Create a setup.py file
 * Install your project into the pip cache
 * If there are any dependencies specified in requirements.txt that are not specified in setup.py, provide the requirements.txt file via the Detect property.
