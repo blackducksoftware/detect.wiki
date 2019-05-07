@@ -12,7 +12,6 @@ The Maven Pom Detector will attempt to run on your project if it finds a pom.xml
 The Maven Pom Detector also requires either mvnw or mvn:
 
 1. Detect looks for mvnw in the source directory (top level). If not found:
-
 1. Detect looks for mvn on $PATH.
 
 The Maven Pom Detector runs `mvn dependency:tree` to get a list of the project's dependencies, and then parses the output.
