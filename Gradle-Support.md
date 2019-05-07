@@ -11,7 +11,7 @@ The Gradle Inspector Detector will attempt to run on your project if it finds a 
 
 The Gradle Inspector Detector also requires either gradlew or gradle:
 
-1. Detect looks for gradlew in the source directory (top level). If not found:
+1. Detect looks for gradlew in the source directory (top level). You can override this by setting the gradle path property. If not overridden and not found:
 1. Detect looks for gradle on $PATH.
 
 The Gradle Inspector Detector runs `gradlew dependencies` to get a list of the project's dependencies, and then parses the output. It consumes the output with the help of a gradle script (`init-detect.gradle`), which it usually downloads automatically.
