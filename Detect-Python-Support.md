@@ -38,6 +38,8 @@ The Pipenv Detector will attempt to run on your project if either of the followi
 1. A Pipfile is found
 1. A Pipfile.lock file is found 
 
-The Pipenv Detector also requires: python and pipenv executables.
+The Pipenv Detector also requires: python and pipenv executables:
+* Detect looks for python (or python3 if the python3 property is set to true) on $PATH. You can override this by setting the python path property.
+* Detect looks for pipenv on $PATH.
 
 The Pip Detector runs “pipenv run pip freeze” and “pipenv graph –bare” and derives dependency info from the output.
