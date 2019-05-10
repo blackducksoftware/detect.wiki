@@ -3,7 +3,7 @@ Detect has two detectors for Nuget:
 * [Nuget Solution Detector](#nugetsolutiondetector)
 
 <a name="nugetprojectdetector"></a>
-# The Nuget Project Detector 
+# Nuget Project Detector 
 
 TBD
 
