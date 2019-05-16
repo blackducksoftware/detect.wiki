@@ -5,6 +5,7 @@
 * [NuGet Support](https://github.com/blackducksoftware/synopsys-detect/wiki/NuGet-Support)
 * [Yocto / BitBake Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Detect-Yocto-(BitBake)-Support)
 * [Bazel Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Bazel-Support)
+* [General Troubleshooting Best Practices](https://github.com/blackducksoftware/synopsys-detect/wiki/General-Troubleshooting-Best-Practices)
 * [Miscellaneous](https://github.com/blackducksoftware/synopsys-detect/wiki/Miscellaneous)
 
 
