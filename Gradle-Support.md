@@ -14,7 +14,9 @@ The Gradle Inspector Detector also requires either gradlew or gradle:
 1. Detect looks for gradlew in the source directory (top level). You can override this by setting the gradle path property. If not overridden and not found:
 1. Detect looks for gradle on $PATH.
 
-The Gradle Inspector Detector runs `gradlew dependencies` to get a list of the project's dependencies, and then parses the output. It consumes the output with the help of a gradle script (`init-detect.gradle`), which it usually downloads automatically.
+The Gradle Inspector Detector runs `gradlew dependencies` to get a list of the project's dependencies, and then parses the output. 
+
+It consumes the output of `gradlew dependencies` with the help of a gradle script (`init-detect.gradle`), which it usually downloads automatically. init-detect.gradle has a dependency DependencyGatherer, that comes from https://github.com/blackducksoftware/integration-gradle-inspector. Filtering (including/excluding projects and configurations) is performed by this gradle/groovy code on the output of the `gradlew dependencies` command.
 
 <a name="gradleparsedetector"></a>
 # Gradle Parse Detector
