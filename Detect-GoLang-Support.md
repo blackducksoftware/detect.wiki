@@ -39,6 +39,6 @@ The GoVendor Detector will attempt to run on your project if the file vendor/ven
 
 The GoVendor Detector does not rely on external executables (go, dep, etc.).
 
-The GoVendor Detector looks in your source directory for a Gopkg.lock file. If it does not exist, it runs dep command(s) to create parses vendor/vendor.json for dependencies.
+The GoVendor Detector parses vendor/vendor.json for dependencies.
 
 
