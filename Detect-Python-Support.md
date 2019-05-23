@@ -28,6 +28,7 @@ Recommendations:
 * Create a setup.py file
 * Install your project into the pip cache
 * If there are any dependencies specified in requirements.txt that are not specified in setup.py, provide the requirements.txt file via the Detect property.
+* If you are using a virtual environment, make sure to switch to that virtual environment when you run Detect. This also applies when you are using a tool (such as poetry) that sets up a python virtual environment. 
 
 <a name="pipenvdetector"></a>
 # Pipenv Detector
