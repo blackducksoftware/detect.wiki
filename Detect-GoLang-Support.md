@@ -30,5 +30,15 @@ The GoDepCli Detector requires "go" and "dep" executables:
 
 The GoDepCli Detector looks in your source directory for a Gopkg.lock file. If it does not exist, it runs dep command(s) to create it. Then the GoDepCli Detector parses Gopkg.lock for dependencies.
 
+<a name="govendordetector"></a>
+# The GoVendor Detector 
+
+The GoVendor Detector can discover dependencies of go language (GoLang) projects.
+
+The GoVendor Detector will attempt to run on your project if the file vendor/vendor.json is found in your source directory.
+
+The GoVendor Detector does not rely on external executables (go, dep, etc.).
+
+The GoVendor Detector looks in your source directory for a Gopkg.lock file. If it does not exist, it runs dep command(s) to create parses vendor/vendor.json for dependencies.
 
 
