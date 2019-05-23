@@ -1,5 +1,3 @@
-Note: This page is currently under development...
-
 Detect has four detectors for GoLang:
 * [GoDepLock Detector](#godeplockdetector)
 * [GoDepCli Detector](#godepclidetector)
