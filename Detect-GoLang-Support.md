@@ -1,4 +1,4 @@
-Note: This page is in development...
+Note: This page is currently under development...
 
 Detect has four detectors for GoLang:
 * [GoDepLock Detector](#godeplockdetector)
@@ -41,4 +41,16 @@ The GoVendor Detector does not rely on external executables (go, dep, etc.).
 
 The GoVendor Detector parses vendor/vendor.json for dependencies.
 
+
+
+<a name="govndrdetector"></a>
+# The GoVndr Detector 
+
+The GoVndr Detector can discover dependencies of go language (GoLang) projects.
+
+The GoVndr Detector will attempt to run on your project if the file vendor.conf is found in your source directory.
+
+The GoVndr Detector does not rely on external executables (go, dep, etc.).
+
+The GoVndr Detector parses vendor.conf for dependencies.
 
