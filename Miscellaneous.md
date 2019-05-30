@@ -1,10 +1,11 @@
 ### Run: 
+```
+bash <(curl -s -L detect.synopsys.com/detect.sh)
+```
 
-    bash <(curl -s -L detect.synopsys.com/detect.sh)
-
-
-    powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm detect.synopsys.com/detect.ps1?$(Get-Random) | iex; detect"
-
+```
+powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm detect.synopsys.com/detect.ps1?$(Get-Random) | iex; detect"
+```
 
 ### Help
     `bash <(curl -s -L detect.synopsys.com/detect.sh) -h`
