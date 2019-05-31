@@ -26,7 +26,7 @@ powershell "[Net.ServicePointManager]::SecurityProtocol = 'tls12'; irm detect.sy
 ```
 
 ### Using Spaces
-Spaces need to be escaped.
+Spaces need to be escaped when using `bash` or `powershell`.
 For example: 
 
 ```
