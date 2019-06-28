@@ -4,7 +4,7 @@ The documentation for Docker Inspector is available [here](https://synopsys.atla
 
 When passed a value for either detect.docker.image or detect.docker.tar, Detect will run Docker Inspector on the given image, creating one code location. Detect then (by default) runs the signature scanner on the image (actually the file system a container created from the image would have at startup time). This creates a second code location.
  
-## Passing Docker Inspector property values to Docker Inspector from Detect
+### Passing Docker Inspector property values to Docker Inspector from Detect
 
 For more complex use cases, you may need to pass Docker Inspector property values to Docker Inspector via Detect. To do this, construct the Detect property name by prefixing the Docker Inspector property name with ```detect.docker.passthrough.```.
 
