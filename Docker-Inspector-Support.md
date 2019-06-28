@@ -1,6 +1,6 @@
 Detect can invoke Docker Inspector to inspect Docker Images. For simple use cases, just add either ```--detect.docker.image=<repo>:<tag>``` or ```--detect.docker.tar=<path to a Docker saved tarfile>``` to the Detect command line.
 
-More information on Docker Inspector is available [here](https://synopsys.atlassian.net/wiki/spaces/INTDOCS/pages/622613/Black+Duck+Docker+Inspector).
+The documentation for Docker Inspector is available [here](https://synopsys.atlassian.net/wiki/spaces/INTDOCS/pages/622613/Black+Duck+Docker+Inspector).
 
 For more complex use cases, you may need to pass Docker Inspector property values to Docker Inspector via Detect. To do this, construct the Detect property name by prefixing the Docker Inspector property name with ```detect.docker.passthrough.```.
 
