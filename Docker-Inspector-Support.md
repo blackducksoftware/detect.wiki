@@ -14,3 +14,5 @@ For example:
 ```
 ./detect.sh --detect.docker.image=ubuntu:latest --detect.docker.passthrough.service.timeout=480000
 ```
+
+You can set any Docker Inspector property via this method.
