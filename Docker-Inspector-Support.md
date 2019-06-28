@@ -2,7 +2,7 @@ Detect can invoke Docker Inspector to inspect Docker Images. For simple use case
 
 The documentation for Docker Inspector is available [here](https://synopsys.atlassian.net/wiki/spaces/INTDOCS/pages/622613/Black+Duck+Docker+Inspector).
 
-When passed a value for either detect.docker.image or detect.docker.tar, Detect will run Docker Inspector on the given image, creating one code location. Detect then (by default) runs the signature scanner on the image (actually the file system the image's container would have at time=0 if you were to run the image). This creates a second code location.
+When passed a value for either detect.docker.image or detect.docker.tar, Detect will run Docker Inspector on the given image, creating one code location. Detect then (by default) runs the signature scanner on the image (actually the file system a container created from the image would have at startup time). This creates a second code location.
  
 ## Passing Docker Inspector property values to Docker Inspector from Detect
 
