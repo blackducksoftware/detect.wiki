@@ -7,6 +7,7 @@
 * [GoLang Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Detect-GoLang-Support)
 * [Yocto / BitBake Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Detect-Yocto-(BitBake)-Support)
 * [Bazel Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Bazel-Support)
+* [Docker Inspector Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Docker-Inspector-Support)
 * [Black Duck User Role Requirements](https://github.com/blackducksoftware/synopsys-detect/wiki/Black-Duck-User-Role-Requirements)
 * [External Servers Accessed by Detect](https://github.com/blackducksoftware/synopsys-detect/wiki/External-Servers-Accessed-by-Detect)
 * [General Troubleshooting Best Practices](https://github.com/blackducksoftware/synopsys-detect/wiki/General-Troubleshooting-Best-Practices)
