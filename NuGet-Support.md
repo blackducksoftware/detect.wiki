@@ -84,4 +84,6 @@ The NuGet Project Detector will run if no Solutions files are found, and one or 
 
 The NuGet Detectors run the appropriate inspector (dotnet: BlackduckNugetInspector or classic: IntegrationNugetInspector), which it normally downloads automatically. The dotnet inspector (BlackduckNugetInspector) uses NuGet client libraries to collect dependency information for your project and write it to a JSON file (<projectname>_inspection.json). Detect then parses that file for the dependency information. 
 
+Both detectors also derive dependency information from any of the following files that it finds: packages.config, project.json, project.lock.json, project.assets.json.
+
 The classic inspector (IntegrationNugetInspector) is similar, but uses the nuget command line executable instead of NuGet client libraries.
