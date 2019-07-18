@@ -1,5 +1,3 @@
-# Overview
-
 The NuGet Detectors can discover dependencies of NuGet projects.
 
 There are two Nuget Detectors (Nuget Solution Detector, and NuGet Project detector). Each detector runs one of two available inspectors: the newer "dotnet" inspector, and the older "classic" (or "exe") inspector.
