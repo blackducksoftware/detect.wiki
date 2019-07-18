@@ -91,4 +91,4 @@ The NuGet Inspectors derive dependency information from the first type of file i
 4. project.json
 5. XML of the project file
 
-After discovering dependencies both the dotnet inspector (BlackduckNugetInspector) and the classic inspector (IntegrationNugetInspector) use NuGet client libraries to collect further information about the dependencies and write it to a JSON file (<projectname>_inspection.json). Detect then parses that file for the dependency information. 
+After discovering dependencies both the dotnet inspector (BlackduckNugetInspector) and the classic inspector (IntegrationNugetInspector) use NuGet client libraries to collect further information about the dependencies and write it to a JSON file (`<projectname>_inspection.json`). Detect then parses that file for the dependency information. 
