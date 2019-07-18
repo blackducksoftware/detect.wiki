@@ -1,19 +1,76 @@
-Detect has two detectors for Nuget:
-* [NuGet Project Detector](#nugetprojectdetector)
-* [NuGet Solution Detector](#nugetsolutiondetector)
+# Overview
 
-<a name="nugetprojectdetector"></a>
-# NuGet Project Detector 
+The NuGet Detectors can discover dependencies of NuGet projects.
 
-TBD
+There are two Nuget Detectors (Nuget Solution Detector, and NuGet Project detector). Each detector runs one of two available inspectors: the newer "dotnet" inspector, and the older "classic" (or "exe") inspector.
 
-<a name="nugetsolutiondetector"></a>
-# NuGet Solution Detector
+On non-Windows systems: Only the dotnet inspector is supported. A dotnet executable is required.
+On Windows systems: Both inspectors (dotnet and classic) are supported. A dotnet executable is not required. If no dotnet executable is found, Detect runs the classic inspector.
 
-The NuGet Solution Detector can discover dependencies of NuGet projects.
+By default, Detect looks for dotnet on $PATH. You can override this by setting the dotnet path property to point to your dotnet executable.
 
-The NuGet Solution Detector will attempt to run on your project if it finds a .sln file.
+The NuGet Detectors do not work with mono.
 
-On non-Windows systems, the NuGet Solution Detector also requires a dotnet executable: Detect looks for dotnet on $PATH. You can override this by setting the dotnet path property to point to your dotnet executable. The NuGet Solution Detector does not work with mono.
+Dotnet inspector: 
+Source: https://github.com/blackducksoftware/blackduck-nuget-inspector
+Binary: https://repo.blackducksoftware.com:443/artifactory/bds-integrations-nuget-release/BlackduckNugetInspector
 
-The NuGet Solution Detector runs BlackduckNugetInspector.dll (which it normally downloads automatically). BlackduckNugetInspector uses NuGet client libraries to collect dependency information for your project and write it to a JSON file (`<projectname>_inspection.json`). Detect then parses that file for the dependency information.
+Classic inspector: 
+Source: https://github.com/blackducksoftware/integration-nuget-inspector
+Binary: https://repo.blackducksoftware.com:443/artifactory/bds-integrations-nuget-release/IntegrationNugetInspector
+
+Each inspector (dotnet and classic) supports two detectors: Nuget Solution Detector, and NuGet Project detector.
+
+The Nuget Solution detectors derive packages (dependencies) from Solution (.sln) files.
+The Nuget Project detectors derive packages (dependencies) from Project (.csproj, .fsproj, etc.) files. The full list of supported project files is:
+````
+// C#
+"*.csproj",
+// F#
+"*.fsproj",
+// VB
+"*.vbproj",
+// Azure Stream Analytics
+"*.asaproj",
+// Docker Compose
+"*.dcproj",
+// Shared Projects
+"*.shproj",
+// Cloud Computing
+"*.ccproj",
+// Fabric Application
+"*.sfproj",
+// Node.js
+"*.njsproj",
+// VC++
+"*.vcxproj",
+// VC++
+"*.vcproj",
+// .NET Core
+"*.xproj",
+// Python
+"*.pyproj",
+// Hive
+"*.hiveproj",
+// Pig
+"*.pigproj",
+// JavaScript
+"*.jsproj",
+// U-SQL
+"*.usqlproj",
+// Deployment
+"*.deployproj",
+// Common Project System Files
+"*.msbuildproj",
+// SQL
+"*.sqlproj",
+// SQL Project Files
+"*.dbproj",
+// RStudio
+"*.rproj"
+````
+
+The NuGet Solution Detector will run if one or more Solution (.sln) files are found.
+The NuGet Project Detector will run if no Solutions files are found, and one or more Project files (see list above) are found.
+
+The NuGet Detectors run the appropriate inspector (dotnet: BlackduckNugetInspector or classic: IntegrationNugetInspector), which it normally downloads automatically. The dotnet inspector (BlackduckNugetInspector) uses NuGet client libraries to collect dependency information for your project and write it to a JSON file (<projectname>_inspection.json). Detect then parses that file for the dependency information. The classic inspector (IntegrationNugetInspector) is similar, but uses the nuget command line executable instead of NuGet client libraries.
