@@ -80,9 +80,9 @@ The Nuget Project detector derives packages (dependencies) from Project (.csproj
 
 The NuGet Solution Detector will run if one or more Solution (.sln) files are found.
 
-The NuGet Project Detector will run if no Solutions files are found, and one or more Project files (see list above) are found.
+The NuGet Project Detector will run if no Solutions files are found, and one or more Project files (see list of Project filetypes above) are found.
 
-The NuGet Detectors run the appropriate inspector (dotnet: BlackduckNugetInspector or classic: IntegrationNugetInspector), which it normally downloads automatically. 
+The NuGet Detectors run the appropriate inspector (dotnet: BlackduckNugetInspector, or classic: IntegrationNugetInspector), which it normally downloads automatically. 
 
 The NuGet Inspectors derive dependency information from the first type of file in this order: 
 1. packages.config
