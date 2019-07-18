@@ -1,5 +1,7 @@
 The NuGet Detectors can discover dependencies of NuGet projects.
 
+# Overview
+
 There are two Nuget Detectors (Nuget Solution Detector, and NuGet Project detector). Each detector runs one of two available inspectors: the newer "dotnet" inspector, and the older "classic" (or "exe") inspector.
 
 On non-Windows systems: Only the dotnet inspector is supported. A dotnet executable is required.
@@ -22,10 +24,13 @@ Source: https://github.com/blackducksoftware/integration-nuget-inspector
 
 Binary: https://repo.blackducksoftware.com:443/artifactory/bds-integrations-nuget-release/IntegrationNugetInspector
 
+# Operation
+
 Each inspector (dotnet and classic) supports two detectors: Nuget Solution Detector, and NuGet Project detector.
 
-The Nuget Solution detectors derive packages (dependencies) from Solution (.sln) files.
-The Nuget Project detectors derive packages (dependencies) from Project (.csproj, .fsproj, etc.) files. The full list of supported project files is:
+The Nuget Solution detector derives packages (dependencies) from Solution (.sln) files.
+
+The Nuget Project detector derives packages (dependencies) from Project (.csproj, .fsproj, etc.) files. The full list of supported project files is:
 ````
 // C#
 "*.csproj",
@@ -74,6 +79,9 @@ The Nuget Project detectors derive packages (dependencies) from Project (.csproj
 ````
 
 The NuGet Solution Detector will run if one or more Solution (.sln) files are found.
+
 The NuGet Project Detector will run if no Solutions files are found, and one or more Project files (see list above) are found.
 
-The NuGet Detectors run the appropriate inspector (dotnet: BlackduckNugetInspector or classic: IntegrationNugetInspector), which it normally downloads automatically. The dotnet inspector (BlackduckNugetInspector) uses NuGet client libraries to collect dependency information for your project and write it to a JSON file (<projectname>_inspection.json). Detect then parses that file for the dependency information. The classic inspector (IntegrationNugetInspector) is similar, but uses the nuget command line executable instead of NuGet client libraries.
+The NuGet Detectors run the appropriate inspector (dotnet: BlackduckNugetInspector or classic: IntegrationNugetInspector), which it normally downloads automatically. The dotnet inspector (BlackduckNugetInspector) uses NuGet client libraries to collect dependency information for your project and write it to a JSON file (<projectname>_inspection.json). Detect then parses that file for the dependency information. 
+
+The classic inspector (IntegrationNugetInspector) is similar, but uses the nuget command line executable instead of NuGet client libraries.
