@@ -1,3 +1,4 @@
+* [Detect Tools and Detectors](https://github.com/blackducksoftware/synopsys-detect/wiki/Tools-and-Detectors)
 * [Configuring the Detect Script via Environment Variables](https://github.com/blackducksoftware/synopsys-detect/wiki/Configuring-the-Detect-Script-via-Environment-Variables)
 * [Advanced Property Management](https://github.com/blackducksoftware/synopsys-detect/wiki/Advanced-Property-Management)
 * [Maven Support](https://github.com/blackducksoftware/synopsys-detect/wiki/Detect-Maven-Support)
