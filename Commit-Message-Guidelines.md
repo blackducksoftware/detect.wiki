@@ -16,7 +16,9 @@ Required: If your commit does not fit into one of the following types, you shoul
 * test: changes related to testing - new tests or changes to existing tests
 * refactor: non-functional code changes - moving packages, renaming classes
 * style: non-code changes - code formatting, header updates
-* build: related to gradle, releasing or the ci
+* build: related to compiling or generating artifacts
+* chore: tasks or things related to non-source files (editing the readme or privacy policy)
+* ci: related to configuration files and scripts for things like travis and jenkins
 
 ## Scope
 Optional: The area in detect that this change affected. Try to keep short and omit when unnecessary. The following scopes are recommended.
