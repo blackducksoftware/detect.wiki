@@ -23,7 +23,6 @@ Ramifications of this approach:
 * If you are using a tool (such as poetry) that sets up a python virtual environment, you will need to run Detect from within that virtual environment.
 
 Recommendations:
-* Plan to migrate to Pipenv, since the Pip Detector is deprecated. While using the Pip Detector:
 * Be sure that Detect is finding the correct python executable (run with logging level at DEBUG and read the log). This is a particular concern if your system has multiple versions of python installed; you want to be sure Detect is using the right python version.
 * Create a setup.py file for your project. 
 * The Pip Detector will derive your project name using your setup.py file if you have one. If you do not have a setup.py file, you must provide the correct project name using the --detect.pip.project.name property.
