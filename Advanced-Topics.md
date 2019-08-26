@@ -12,6 +12,7 @@
 * [Black Duck User Role Requirements](https://github.com/blackducksoftware/synopsys-detect/wiki/Black-Duck-User-Role-Requirements)
 * [External Servers Accessed by Detect](https://github.com/blackducksoftware/synopsys-detect/wiki/External-Servers-Accessed-by-Detect)
 * [General Troubleshooting Best Practices](https://github.com/blackducksoftware/synopsys-detect/wiki/General-Troubleshooting-Best-Practices)
+* [Solutions to common problems](https://github.com/blackducksoftware/synopsys-detect/wiki/Solutions-to-common-problems)
 * [Miscellaneous](https://github.com/blackducksoftware/synopsys-detect/wiki/Miscellaneous)
 
 
