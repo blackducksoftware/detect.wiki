@@ -1,4 +1,4 @@
-# 
+# DETECT_SOURCE was not set or computed correctly
 
 ## Symptom
 
