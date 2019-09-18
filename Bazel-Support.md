@@ -15,7 +15,7 @@ INFO: Invocation ID: dfe8718d-b4db-4bd9-b9b9-57842cca3fb4
 @com_google_guava_guava//jar:jar
 Loading: 0 packages loaded
 ```
-Then, it gets the group/artifact/version for each dependency:
+Then, it gets details for each dependency (it prepends //external: to the dependency name for this command):
 ```
 $ bazel query 'kind(maven_jar, //external:org_apache_commons_commons_io)' --output xml
 INFO: Invocation ID: 0a320967-b2a8-4b36-ab47-e183bc4d4781
