@@ -28,4 +28,4 @@ INFO: Invocation ID: 0a320967-b2a8-4b36-ab47-e183bc4d4781
 </query>
 Loading: 0 packages loaded
 ```
-
+Finally, it parses the group/artifact/version details from the value of the string element with name "artifact".
