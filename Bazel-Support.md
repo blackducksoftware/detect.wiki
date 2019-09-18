@@ -5,3 +5,27 @@ The Bazel Detector will attempt to run on your project if you provide a Bazel bu
 The Bazel Detector also requires a bazel executable on $PATH.
 
 The Bazel Detector runs a bazel query on the given target to get a list of jar dependencies. On each jar dependency, the Bazel Detector runs another bazel query to get its artifact details (group, artifact, version).
+
+Here’s an example of how Detect’s bazel detector currently identifies components:
+First, it gets a list of dependencies:
+```
+bazel query 'filter("@.*:jar", deps(//:ProjectRunner))'
+INFO: Invocation ID: dfe8718d-b4db-4bd9-b9b9-57842cca3fb4
+@org_apache_commons_commons_io//jar:jar
+@com_google_guava_guava//jar:jar
+Loading: 0 packages loaded
+```
+Then, it gets the group/artifact/version for each dependency:
+```
+bazel query 'kind(maven_jar, //external:org_apache_commons_commons_io)' --output xml
+INFO: Invocation ID: 0a320967-b2a8-4b36-ab47-e183bc4d4781
+<?xml version="1.1" encoding="UTF-8" standalone="no"?>
+<query version="2">
+    <rule class="maven_jar" location="/root/home/steve/examples/java-tutorial/WORKSPACE:6:1" name="//external:org_apache_commons_commons_io">
+        <string name="name" value="org_apache_commons_commons_io"/>
+        <string name="artifact" value="org.apache.commons:commons-io:1.3.2"/>
+    </rule>
+</query>
+Loading: 0 packages loaded
+```
+
