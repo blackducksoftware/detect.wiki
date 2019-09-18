@@ -6,7 +6,7 @@ The Bazel Detector also requires a bazel executable on $PATH.
 
 The Bazel Detector runs a bazel query on the given target to get a list of jar dependencies. On each jar dependency, the Bazel Detector runs another bazel query to get its artifact details (group, artifact, version).
 
-Here’s an example of how Detect’s bazel detector currently identifies components:
+Here’s an example (using the equivalent commands that Detect runs, but from the command line) of how Detect’s bazel detector currently identifies components:
 First, it gets a list of dependencies:
 ```
 $ bazel query 'filter("@.*:jar", deps(//:ProjectRunner))'
