@@ -28,7 +28,7 @@ DETECT_SOURCE was not set or computed correctly, please check your configuration
 
 If the curl command described above does not successfully return a value for property DETECT_LATEST, you must determine why, and make the changes necessary so that curl command works.
 
-# Docker Inspector error: Error inspecting image: The Black Duck url must be specified. Either an API token or a username/password must be specified.
+# Docker Inspector error fails after logging: "The Black Duck url must be specified"
 
 ## Symptom
 
