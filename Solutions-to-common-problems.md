@@ -44,3 +44,17 @@ Detect 5.5.1 and earlier have a bug that prevent them from working with Docker I
 There are two possible solutions:
 1. Upgrade to Detect 5.6.0 or newer, or:
 1. Configure Detect to use Docker Inspector 8.1.6 with the argument: --detect.docker.inspector.version=8.1.6
+
+# Detect fails and a TRACE log shows an HTTP response from Black Duck of "402 Payment Required" or "502 Bad Gateway"
+
+## Symptom
+
+Detect fails, and a TRACE log contains "402 Payment Required" or "502 Bad Gateway".
+
+## Possible cause
+
+Black Duck does not have a required feature (notifications, binary analysis, etc.) enabled.
+
+## Solution
+
+Enable the required feature on the Black Duck server.
