@@ -24,9 +24,13 @@ Ramifications of this approach:
 
 Recommendations:
 * Be sure that Detect is finding the correct python executable (run with logging level at DEBUG and read the log). This is a particular concern if your system has multiple versions of python installed; you want to be sure Detect is using the right python version.
-* Create a setup.py file for your project. 
+* Create a setup.py file for your project.
+* Install your project and dependencies into the pip cache:
+````
+python setup.py install
+pip install -r requirements.txt
+```` 
 * The Pip Detector will derive your project name using your setup.py file if you have one. If you do not have a setup.py file, you must provide the correct project name using the --detect.pip.project.name property.
-* Install your project into the pip cache.
 * If there are any dependencies specified in requirements.txt that are not specified in setup.py, provide the requirements.txt file via the Detect property.
 * If you are using a virtual environment, make sure to switch to that virtual environment when you run Detect. This also applies when you are using a tool (such as poetry) that sets up a python virtual environment. 
 
