@@ -1,6 +1,6 @@
 # Overview
 
-The BitBake Detector can discover dependencies of custom Linux distribution projects built using Yocto version 2.3 and higher.
+The BitBake Detector can discover dependencies of custom Linux distribution projects built using Yocto version 2.0 and higher.
 
 The BitBake Detector will attempt to run on your project if all of the following are true:
 1. A build environment init script (typically oe-init-build-env) is found in the source directory.
