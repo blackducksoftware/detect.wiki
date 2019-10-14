@@ -20,4 +20,4 @@ Note: In an upcoming release of Detect, architecture is not taken into account i
 
 Symptom: Error in log like: `ERROR: Nothing PROVIDES '<package>'`
 
-Detect requires Yocto versions 2.0 and higher.
+Detect requires Yocto versions 2.3 and higher.
