@@ -47,4 +47,6 @@ The Pipenv Detector also requires: python and pipenv executables:
 * Detect looks for python (or python3 if the python3 property is set to true) on $PATH. You can override this by setting the python path property.
 * Detect looks for pipenv on $PATH.
 
-The Pip Detector runs `pipenv run pip freeze` and `pipenv graph --bare` and derives dependency info from the output. The dependency hierarchy is derived from the output of `pipenv graph --bare`. The output of `pipenv run pip freeze` is used only to improve the accuracy of dependency names and versions.
+The Pipenv Detector runs `pipenv run pip freeze` and `pipenv graph --bare` and derives dependency info from the output. The dependency hierarchy is derived from the output of `pipenv graph --bare`. The output of `pipenv run pip freeze` is used only to improve the accuracy of dependency versions.
+
+To troubleshooting of the Pipenv detector, start by running `pipenv graph --bare`, and making sure that output looks correct (since this is the basis from which Detect constructs the BDIO). If the output of `pipenv graph --bare` does not look correct, make sure the packages (dependencies) have been installed into the pipenv virtual environment (`pipenv install`).
