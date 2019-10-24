@@ -2,7 +2,7 @@ Detect can invoke Docker Inspector to inspect Docker Images. For simple use case
 
 The documentation for Docker Inspector is available [here](https://synopsys.atlassian.net/wiki/spaces/INTDOCS/pages/622613/Black+Duck+Docker+Inspector).
 
-When passed a value for either detect.docker.image or detect.docker.tar, Detect will run Docker Inspector on the given image, creating one code location. Detect then (by default) runs the signature scanner on the image (actually the file system a container created from the image would have at startup time). This creates a second code location.
+When passed a value for either detect.docker.image or detect.docker.tar, Detect will run Docker Inspector on the given image (the "target image"), creating one code location. Detect then (by default) runs the signature scanner on the image (actually the file system a container created from the image would have at startup time; see [Detect's scan target](#scantarget) for more details). This creates a second code location.
  
 ### Passing Docker Inspector property values to Docker Inspector from Detect
 
@@ -16,6 +16,13 @@ For example:
 ```
 
 You can set any Docker Inspector property via this method.
+
+<a name="scantarget"></a>
+### Detect's scan target
+
+When a Docker image is run (for example, via a `docker run` command), a container is created. That container has a file system (the "container file system"). The container file system at the instant the container is created (the "initial container file system") can be determined in advance from the image without running the image. Because the target image is not yet trusted, Docker Inspector does not run the image (that is, it does not create a container from the image), but it does construct the initial container file system (the file system a container would have at the instant it is created). 
+
+When Detect invokes both Docker Inspector (because either detect.docker.image or detect.docker.tar is set), and the signature scanner (as it does by default), the target of that signature scan is the initial container file system constructed by Docker Inspector, packaged in a way to optimize results from Black Duck's matching algorithms. Rather than running the signature scanner on the initial container file system directly, Detect runs the signature scanner on a new image (the "squashed image") constructed using the initial container file system (built by Docker Inspector). Packaging the initial container file system in a Docker image triggers matching algorithms within Black Duck that optimize match results for Linux file systems.
 
 ### Isolating application components
 
