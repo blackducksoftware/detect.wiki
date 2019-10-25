@@ -1,11 +1,11 @@
 IMPORTANT: The most up-to-date sources of this information are the scripts themselves.
 
-The Detect bash and powershell scripts use the following environment variables.
+The Detect bash and powershell scripts use the following (optional) environment variables.
 
 ### DETECT_SOURCE
-If the Detect source is specified, the script will use this url to download the detect jar.
+The URL of the Detect .jar file to download and run.
 ### DETECT_LATEST_RELEASE_VERSION
-If no Detect source is specified, the script will use determine the url using the given version. 
+If you would like to run a Detect version other than the latest, set DETECT_LATEST_RELEASE_VERSION to the Detect version you would like to run (for example: 5.6.2). DETECT_SOURCE has precedence over DETECT_LATEST_RELEASE_VERSION. 
 ### DETECT_VERSION_KEY
 If no Detect source or version is specified, the script will use the version key to query Artifactory for the correct version to download. By default it will look for DETECT_LATEST, however the detect artifactory also includes keys for (some of) the major versions of Detect such as DETECT_LATEST_4. 
 ### DETECT_JAR_PATH
