@@ -7,6 +7,7 @@ The URL of the Detect .jar file to download and run.
 ### DETECT_LATEST_RELEASE_VERSION
 If you would like to run a Detect version other than the latest, set DETECT_LATEST_RELEASE_VERSION to the Detect version you would like to run (for example: 5.6.2). DETECT_SOURCE has precedence over DETECT_LATEST_RELEASE_VERSION. 
 ### DETECT_VERSION_KEY
+**Note:  Use this to lock to a major version of your choosing**
 If no Detect source or version is specified, the script will use the version key to query Artifactory for the correct version to download. By default it will look for DETECT_LATEST, however the detect artifactory also includes keys for (some of) the major versions of Detect such as DETECT_LATEST_4. 
 ### DETECT_JAR_PATH
 If Detect jar path is provided, the script will use this location when downloading and running detect. The location of the jar will be DETECT_JAR_PATH/hub-detect-<version>.jar. The bash script will default to '/tmp' if no option is specified.
