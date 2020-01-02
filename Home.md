@@ -1,1 +1,1 @@
-Latest online help is [here](https://blackducksoftware.github.io/synopsys-detect/latest/).
+The latest online help is [here](https://blackducksoftware.github.io/synopsys-detect/latest/).
