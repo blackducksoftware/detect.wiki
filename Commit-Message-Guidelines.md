@@ -19,6 +19,7 @@ Required: If your commit does not fit into one of the following types, you shoul
 * build: related to compiling or generating artifacts
 * chore: tasks or things related to non-source files (editing the readme or privacy policy)
 * ci: related to configuration files and scripts for things like travis and jenkins
+* docs: changes to documentation
 
 ## Scope
 Optional: The area in detect that this change affected. Try to keep short and omit when unnecessary. The following scopes are recommended.
