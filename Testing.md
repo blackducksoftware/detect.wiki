@@ -27,7 +27,7 @@ Cons:
 
 Functional tests operate on a _slightly_ larger scale and may test the coordination of multiple units. They may rely on external dependencies such as files in resources. 
 
-A good functional test generally replicates a single edge with the smallest amount of data needed for the edge case to occur. For example, a functional tests wants to check that if a lock file is missing a dependency the transformer handles it. In this case, our functional test creates a small handcrafted lock file and runs that through a Parser and Transformer to verify the edge case is handled correctly.
+A good functional test generally replicates a single edge case with the smallest amount of data needed for the edge case to occur. For example, a functional tests wants to check that if a lock file is missing a dependency the transformer handles it. In this case, our functional test creates a small handcrafted lock file and runs that through a Parser and Transformer to verify the edge case is handled correctly.
 
 Inline strings are preferred as it keeps the text "close" to the unit test - but if escaping or size becomes unwieldy it should be moved to a resource file. 
 
