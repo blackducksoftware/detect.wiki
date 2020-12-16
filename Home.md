@@ -9,4 +9,5 @@ Links to other versions of Detect's documentation can be found [here](https://de
 
 ## For Developers
 * [Commit Message Guidelines](https://github.com/blackducksoftware/synopsys-detect/wiki/Commit-Message-Guidelines)
+* [Documenting your changes](https://github.com/blackducksoftware/synopsys-detect/wiki/Documenting-your-changes)
 * [Detectable Bookmarks](https://github.com/blackducksoftware/synopsys-detect/wiki/Detectable-Bookmarks)
