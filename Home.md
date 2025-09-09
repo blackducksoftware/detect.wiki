@@ -1,8 +1,6 @@
 # Detect Documentation
 The latest online help for Detect can be found [here](https://documentation.blackduck.com/bundle/detect/page/introduction.html). 
 
-Links to other versions of Detect's documentation can be found [here](https://detect.synopsys.com/docs).
-
 
 
 ***
